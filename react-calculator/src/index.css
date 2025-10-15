@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply flex items-center justify-center h-screen bg-gradient-to-br from-teal-400 to-teal-800 font-sans;
+}
+
+.app {
+  @apply w-80 p-6;
+}
+
+.title {
+  @apply text-center text-white text-2xl mb-4 font-semibold;
+}
+
+.calculator {
+  @apply bg-white rounded-2xl p-5 shadow-lg;
+}
+
+.display {
+  @apply w-full h-14 rounded-lg border border-gray-200 p-2 text-right text-lg mb-3 outline-none;
+}
+
+.buttons {
+  @apply grid grid-cols-4 gap-2;
+}
+
+.calc-btn {
+  @apply h-12 rounded-lg bg-teal-500 text-white text-lg hover:bg-teal-600 transition;
+}
+
+.op {
+  @apply bg-teal-700 hover:bg-teal-800;
+}
+
+.equal {
+  @apply col-span-1 row-span-2 h-[106px];
+}
+
+.zero {
+  @apply col-span-2;
+}
